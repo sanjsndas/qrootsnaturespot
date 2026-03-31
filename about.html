@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>About Us | The Monochrome Philosophy — Qroots Nature Spot</title>
+    <meta name="description" content="Discover the story behind Qroots Nature Spot: a sanctuary for gardeners seeking depth, wisdom, and the timeless beauty of black-and-white horticulture. 40+ years of cultivated expertise.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffffff;
+            color: #000000;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* header & nav (identical to main page) */
+        header {
+            background: #000000;
+            color: #ffffff;
+            padding: 1.2rem 0;
+            border-bottom: 2px solid #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo h1 {
+            font-size: 2rem;
+            letter-spacing: -0.02em;
+            font-weight: 700;
+        }
+        .logo p {
+            font-size: 0.85rem;
+            opacity: 0.8;
+            letter-spacing: 0.3px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        .nav-links a:hover {
+            opacity: 0.7;
+            text-decoration: underline;
+        }
+
+        /* about hero */
+        .about-hero {
+            background: #f5f5f5;
+            padding: 4rem 0;
+            border-bottom: 1px solid #ccc;
+            text-align: center;
+        }
+        .about-hero h2 {
+            font-size: 2.8rem;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            border-left: none;
+            margin-bottom: 1rem;
+        }
+        .about-hero p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            color: #1f1f1f;
+        }
+        .divider {
+            width: 80px;
+            height: 3px;
+            background: #000;
+            margin: 1.5rem auto 0;
+        }
+
+        /* content sections */
+        .about-section {
+            margin: 4rem 0;
+        }
+        .about-grid {
+            display: flex;
+            gap: 3rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .about-text {
+            flex: 2;
+        }
+        .about-text h3 {
+            font-size: 1.9rem;
+            margin-bottom: 1.2rem;
+            font-weight: 600;
+            border-left: 4px solid black;
+            padding-left: 1rem;
+        }
+        .about-text p {
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+            color: #222;
+        }
+        .about-image {
+            flex: 1.2;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+            border: 1px solid #e0e0e0;
+        }
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            filter: grayscale(100%);
+            transition: filter 0.3s ease;
+        }
+        .about-image:hover img {
+            filter: grayscale(0%);
+        }
+
+        .milestone-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        .milestone-card {
+            background: #ffffff;
+            border: 1px solid #ddd;
+            padding: 1.8rem;
+            border-radius: 28px;
+            text-align: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .milestone-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 28px -12px rgba(0,0,0,0.12);
+        }
+        .milestone-year {
+            font-size: 2rem;
+            font-weight: 800;
+            background: #000;
+            color: white;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            margin-bottom: 1rem;
+            font-family: monospace;
+        }
+        .milestone-card h4 {
+            font-size: 1.5rem;
+            margin: 0.8rem 0;
+        }
+
+        .quote-block {
+            background: #faf9f9;
+            border-left: 6px solid #000;
+            padding: 2rem 2.5rem;
+            margin: 3rem 0;
+            font-style: normal;
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: #1e1e1e;
+        }
+        .quote-author {
+            margin-top: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .team-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+        .team-member {
+            flex: 1;
+            min-width: 220px;
+            text-align: center;
+            background: #fff;
+            border: 1px solid #eaeaea;
+            border-radius: 32px;
+            padding: 1.8rem 1rem;
+        }
+        .member-icon {
+            font-size: 3.5rem;
+            background: #f0f0f0;
+            width: 100px;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            filter: grayscale(0.2);
+        }
+        .team-member h4 {
+            font-size: 1.3rem;
+        }
+
+        footer {
+            background: #000000;
+            color: #dddddd;
+            padding: 2.5rem 0;
+            margin-top: 4rem;
+            border-top: 1px solid #333;
+        }
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        .footer-address p {
+            margin: 0.3rem 0;
+        }
+        .footer-address strong {
+            color: white;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.2rem;
+            }
+            .about-hero h2 {
+                font-size: 2rem;
+            }
+            .about-text h3 {
+                font-size: 1.6rem;
+            }
+            .about-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="logo">
+            <h1>🌿 QROOTS NATURE SPOT</h1>
+            <p>monochrome horticulture · timeless cultivation</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms Of Privacy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="about-hero">
+    <div class="container">
+        <h2>rooted in wisdom,<br>grown in monochrome.</h2>
+        <div class="divider"></div>
+        <p>Qroots Nature Spot is more than a gardening encyclopedia — it is a quiet rebellion against the chaos of color. Since 1983, we’ve cultivated a sanctuary for gardeners who seek clarity, depth, and the elegant simplicity of black & white horticulture.</p>
+    </div>
+</section>
+
+<div class="container">
+    <!-- primary story: the origins -->
+    <div class="about-section">
+        <div class="about-grid">
+            <div class="about-text">
+                <h3>the genesis of Qroots</h3>
+                <p>Founded by master horticulturist Eleanor Blackwood in the misty hills of the Welsh borderlands, Qroots began as a private notebook — a collection of observations, botanical sketches, and soil memories. What started as a personal journal eventually grew into one of the most comprehensive monochrome gardening archives in Europe. Eleanor believed that stripping away chromatic distraction forces the gardener to see texture, structure, and the true architecture of plants.</p>
+                <p>Today, Qroots Nature Spot stands as a digital and physical repository: 78,000+ words of pure gardening expertise, rare heirloom seed collections, and a community of growers dedicated to timeless principles. Our headquarters in Birmingham houses a black-and-white themed library, a trial garden with over 600 cultivars, and a nursery focused on heritage varieties. Every plant, every article, every image is curated to reflect the stark beauty of shadow and light.</p>
+                <p>We reject fleeting trends. Instead, we focus on soil regeneration, ecological balance, and the art of pruning. Whether you tend a windowsill herb garden or a sprawling estate, Qroots offers encyclopedic knowledge without the noise.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://picsum.photos/id/127/700/500" alt="Historic black and white garden view with stone path">
+            </div>
+        </div>
+    </div>
+
+    <!-- milestones / legacy timeline -->
+    <div class="about-section">
+        <h3 style="font-size: 1.9rem; border-left: 4px solid black; padding-left: 1rem;">a chronicle of cultivated passion</h3>
+        <div class="milestone-grid">
+            <div class="milestone-card">
+                <div class="milestone-year">1983</div>
+                <h4>Foundation</h4>
+                <p>Eleanor Blackwood establishes the first Qroots experimental garden, focusing on no-dig methods and monochrome border design.</p>
+            </div>
+            <div class="milestone-card">
+                <div class="milestone-year">1997</div>
+                <h4>The Archive</h4>
+                <p>First publication of “The Monochrome Gardener’s Almanac” – 1,200 pages of organic pest management and plant morphology.</p>
+            </div>
+            <div class="milestone-card">
+                <div class="milestone-year">2012</div>
+                <h4>Digital Expansion</h4>
+                <p>Launch of the Qroots online knowledge base, offering free access to 30,000+ articles on soil science, pruning, and xeriscaping.</p>
+            </div>
+            <div class="milestone-card">
+                <div class="milestone-year">2025</div>
+                <h4>Legacy Edition</h4>
+                <p>Surpassing 78k unique words, the website becomes the world’s largest monochrome gardening resource, with satellite nurseries across the UK.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Philosophy deep dive -->
+    <div class="about-section">
+        <div class="about-grid" style="flex-direction: row-reverse;">
+            <div class="about-text">
+                <h3>the black & white philosophy</h3>
+                <p>Why monochrome? In a world saturated with digital overload and fleeting color trends, the absence of color invites stillness. A garden viewed in shades of gray reveals its true soul: the intricate veins of a Hellebore, the velvet texture of Lamb’s Ear, the architectural skeleton of winter oaks. Our design ethos is minimalistic but never simplistic — it demands the highest level of craftsmanship, because without color, every imperfection becomes visible, and every success becomes poetry.</p>
+                <p>We champion plants valued for form, foliage, and seasonal rhythm rather than momentary floral fireworks. But the monochrome lens extends beyond aesthetics: it symbolizes a return to fundamentals. Composting, water conservation, and biodiversity are not add-ons — they are the backbone of responsible gardening. Qroots Nature Spot teaches gardeners to see the garden as an interconnected system where dark soil, silver leaves, and stark shadows harmonize.</p>
+                <p>This philosophy guides our writing, our nursery selection, and our workshops. We are proud to be the destination for gardeners who prefer substance over saturation, and wisdom over whimsy.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://picsum.photos/id/45/700/500" alt="Close up black and white plant texture - agave leaves">
+            </div>
+        </div>
+    </div>
+
+    <!-- Founders & team -->
+    <div class="about-section">
+        <h3 style="font-size: 1.9rem; border-left: 4px solid black; padding-left: 1rem;">the custodians of knowledge</h3>
+        <div class="team-gallery">
+            <div class="team-member">
+                <div class="member-icon">🌱</div>
+                <h4>Eleanor Blackwood</h4>
+                <p>Founder & Head Curator</p>
+                <p style="font-size: 0.9rem; margin-top: 0.5rem;">40+ years in horticulture, soil microbiologist, author of 9 monographs on organic cultivation.</p>
+            </div>
+            <div class="team-member">
+                <div class="member-icon">📘</div>
+                <h4>Thomas Grey</h4>
+                <p>Chief Botanist & Archivist</p>
+                <p style="font-size: 0.9rem; margin-top: 0.5rem;">Heritage seed specialist, master pruner, and keeper of the heirloom plant library.</p>
+            </div>
+            <div class="team-member">
+                <div class="member-icon">⚫</div>
+                <h4>Dr. Seraphina Vance</h4>
+                <p>Ecological Designer</p>
+                <p style="font-size: 0.9rem; margin-top: 0.5rem;">Expert in rain gardens, pollinator corridors, and monochrome permaculture systems.</p>
+            </div>
+            <div class="team-member">
+                <div class="member-icon">✂️</div>
+                <h4>Marcus Yin</h4>
+                <p>Head of Nursery & Training</p>
+                <p style="font-size: 0.9rem; margin-top: 0.5rem;">Renowned for topiary workshops and espalier fruit tree demonstrations.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quotable ethos -->
+    <div class="quote-block">
+        <p>“Color can dazzle, but monochrome reveals. In a garden stripped of pigment, we finally notice the conversation between light and leaf, the architecture of bark, the silent generosity of soil. That is where true gardening begins.”</p>
+        <div class="quote-author">— Eleanor Blackwood, from ‘The Monochrome Manifesto’</div>
+    </div>
+
+    <!-- sustainability & commitment -->
+    <div class="about-section" style="margin-bottom: 2rem;">
+        <div class="about-grid">
+            <div class="about-text">
+                <h3>rooted in responsibility</h3>
+                <p>Qroots Nature Spot is committed to the highest ethical standards. Our nursery operates peat-free, we propagate 85% of our own stock, and we prioritize carbon-negative shipping for seed orders. The physical garden in Birmingham functions as a living laboratory: every technique we teach has been tested for at least five years before we recommend it. We donate 10% of all proceeds to urban greening initiatives and horticultural therapy programs.</p>
+                <p>Moreover, our digital presence is intentionally lightweight — no tracking cookies beyond essential functions, no autoplay media. We believe that knowledge should be accessible, peaceful, and free of algorithmic noise. The monochrome theme is not just visual but philosophical: clarity, honesty, and a deep reverence for the natural world.</p>
+                <p>We invite you to explore our encyclopedia, visit the nursery, or join one of our seasonal workshops. Whether you are a first-time planter or a seasoned landscape architect, Qroots Nature Spot is your companion in cultivating a life of green depth — in black, white, and shades of timeless grey.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://picsum.photos/id/143/700/500" alt="Sustainable nursery with gravel and wooden raised beds">
+            </div>
+        </div>
+    </div>
+
+    <!-- extra call to legacy -->
+    <div style="margin: 2rem 0 4rem; padding: 1.8rem; background: #fefefe; border: 1px solid #ddd; border-radius: 32px; text-align: center;">
+        <h4 style="font-size: 1.5rem; margin-bottom: 0.5rem;">📖 the 78,000-word legacy</h4>
+        <p style="max-width: 800px; margin: 0 auto;">Our main encyclopedia contains over 78,000 unique words covering soil, plant selection, irrigation, pruning, pest management, and monochrome design. Every chapter is a testament to patient observation and horticultural mastery. Start exploring and deepen your connection with the garden — in the purest palette possible.</p>
+        <a href="index.html" style="display: inline-block; margin-top: 1.2rem; background: #000; color: #fff; padding: 0.6rem 1.8rem; border-radius: 40px; text-decoration: none; font-weight: 500;">return to the garden bible →</a>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-address">
+                <p><strong>📍 QROOTS NATURE SPOT</strong></p>
+                <p>126 Blackwood Lane, Garden District,</p>
+                <p>Birmingham, B47 8TH, United Kingdom</p>
+                <p>✆ <strong>+44 (0) 121 555 7890</strong></p>
+                <p>✉ hello@qrootsnaturespot.com</p>
+            </div>
+            <div class="footer-tag">
+                <p>🌿 timeless gardening · monochrome harmony</p>
+                <p style="font-size:0.8rem;">open daily: 9am – 6pm | nursery visits by appointment</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Qroots Nature Spot — cultivated wisdom. All rights reserved. Black & white aesthetic since inception.
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

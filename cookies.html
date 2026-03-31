@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Qroots Nature Spot | Cookies Policy — Monochrome Gardening Wisdom</title>
+    <meta name="description" content="Learn how Qroots Nature Spot uses cookies to enhance your gardening experience. Our commitment to transparency, privacy, and the timeless cultivation of trust.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffffff;
+            color: #000000;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* header — monochrome consistency */
+        header {
+            background: #000000;
+            color: #ffffff;
+            padding: 1.2rem 0;
+            border-bottom: 2px solid #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo h1 {
+            font-size: 2rem;
+            letter-spacing: -0.02em;
+            font-weight: 700;
+        }
+        .logo p {
+            font-size: 0.85rem;
+            opacity: 0.8;
+            letter-spacing: 0.3px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        .nav-links a:hover {
+            opacity: 0.7;
+            text-decoration: underline;
+        }
+
+        /* page hero */
+        .page-hero {
+            background: #f5f5f5;
+            padding: 3rem 0;
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+        }
+        .page-hero h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+        .page-hero p {
+            max-width: 700px;
+            margin: 0.8rem auto 0;
+            font-size: 1.2rem;
+            color: #2c2c2c;
+        }
+
+        /* policy content styling — clean, editorial, monochrome */
+        .policy-card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 32px;
+            margin: 3rem 0;
+            padding: 2.5rem 2.8rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+            transition: box-shadow 0.2s;
+        }
+        @media (max-width: 780px) {
+            .policy-card {
+                padding: 1.8rem;
+            }
+            .container {
+                padding: 0 1.2rem;
+            }
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+        }
+
+        .policy-card h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 1.5rem 0 0.8rem 0;
+            border-left: 4px solid #000;
+            padding-left: 1rem;
+        }
+        .policy-card h2:first-of-type {
+            margin-top: 0.2rem;
+        }
+        .policy-card h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 1.5rem 0 0.5rem 0;
+            color: #111;
+        }
+        .policy-card p, .policy-card li {
+            color: #2c2c2c;
+            margin-bottom: 1rem;
+        }
+        .policy-card ul, .policy-card ol {
+            margin: 0.8rem 0 1.2rem 2rem;
+        }
+        .policy-card li {
+            margin-bottom: 0.5rem;
+        }
+        .policy-card hr {
+            margin: 2rem 0;
+            border: none;
+            border-top: 1px solid #ddd;
+        }
+        .badge-note {
+            background: #fafaf7;
+            border-left: 3px solid #000;
+            padding: 1.2rem 1.5rem;
+            border-radius: 20px;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+        .cookie-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.9rem;
+        }
+        .cookie-table th, .cookie-table td {
+            border: 1px solid #ccc;
+            padding: 0.8rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .cookie-table th {
+            background: #f1f1ef;
+            font-weight: 700;
+        }
+        .btn-manage {
+            display: inline-block;
+            background: #000;
+            color: #fff;
+            text-decoration: none;
+            padding: 0.7rem 1.8rem;
+            border-radius: 40px;
+            font-weight: 500;
+            margin: 1rem 0 0.5rem;
+            transition: opacity 0.2s;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.9rem;
+        }
+        .btn-manage:hover {
+            opacity: 0.85;
+        }
+        .consent-bar {
+            background: #fff9ef;
+            border: 1px solid #ddd;
+            border-radius: 28px;
+            padding: 1.2rem 1.8rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin: 2rem 0 1rem;
+        }
+        .consent-buttons {
+            display: flex;
+            gap: 0.8rem;
+        }
+        .cookie-btn {
+            background: transparent;
+            border: 1px solid #333;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+        .cookie-btn.primary {
+            background: #000;
+            color: #fff;
+            border-color: #000;
+        }
+        .cookie-btn.primary:hover {
+            opacity: 0.85;
+        }
+        .cookie-btn.secondary:hover {
+            background: #eee;
+        }
+        footer {
+            background: #000000;
+            color: #dddddd;
+            padding: 2.5rem 0;
+            margin-top: 2rem;
+            border-top: 1px solid #333;
+        }
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        .footer-address p {
+            margin: 0.3rem 0;
+        }
+        .footer-address strong {
+            color: white;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+        .small-meta {
+            font-size: 0.75rem;
+            color: #555;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="logo">
+            <h1>🌿 QROOTS NATURE SPOT</h1>
+            <p>monochrome horticulture · timeless cultivation</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms Of Privacy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>🍪 cookies & cultivation ⚫</h1>
+        <p>Our garden uses small data seeds (cookies) to enrich your experience. Transparency rooted in respect — just like heirloom horticulture.</p>
+    </div>
+</section>
+
+<div class="container">
+    <div class="policy-card">
+        <h2>◼︎ Our cookie philosophy</h2>
+        <p>At Qroots Nature Spot, we believe in the honest exchange between gardener and land — the same principle applies to your digital journey. Cookies help us remember your preferences, understand how our encyclopedia of gardening wisdom is explored, and ensure our monochrome sanctuary performs flawlessly. This policy explains the types of cookies we use, why we use them, and how you can manage your choices.</p>
+        
+        <div class="badge-note">
+            <strong>🌱 Rooted consent:</strong> By using our website, you agree to the use of cookies in accordance with this policy, unless you have configured your browser to refuse them. You can change your preferences anytime via our consent tool or browser settings.
+        </div>
+
+        <h2>◼︎ What are cookies?</h2>
+        <p>Cookies are tiny text files stored on your device when you visit a website. They act as memory markers — allowing the site to recognise your device, remember your language preferences, login state, and analyse visitor patterns. We only use cookies that align with our monochrome ethos: simplicity, utility, and respect for your privacy.</p>
+
+        <h2>◼︎ Categories of cookies we use</h2>
+        <table class="cookie-table">
+            <thead>
+                <tr><th>Type</th><th>Purpose</th><th>Duration</th></tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Essential (strictly necessary)</strong></td><td>Enable core functionality such as page navigation, secure areas, and form submissions. The website cannot function properly without these cookies.</td><td>Session / persistent (up to 1 year)</td></tr>
+                <tr><td><strong>Preference & functional</strong></td><td>Remember your choices (like language, region, or newsletter consent status) to provide improved, personalised features.</td><td>Up to 12 months</td></tr>
+                <tr><td><strong>Analytics / performance</strong></td><td>Help us understand how visitors interact with our gardening encyclopedia (pages visited, time spent, search queries). We use aggregated data to refine our content — all anonymised.</td><td>Up to 24 months</td></tr>
+                <tr><td><strong>Marketing & social (opt-in)</strong></td><td>Allow us to measure the effectiveness of our community campaigns or gardening events. We never sell data. These cookies are set only with your explicit consent.</td><td>Up to 18 months</td></tr>
+            </tbody>
+        </table>
+
+        <h3>🍪 Specific cookies we may deploy</h3>
+        <ul>
+            <li><strong>qroots_session</strong> — essential session ID for secure browsing and form handling.</li>
+            <li><strong>gardener_pref</strong> — stores your preferred view (monochrome contrast, font size) and last visited workshop section.</li>
+            <li><strong>_ga / _gid (Google Analytics)</strong> — anonymised statistics about traffic sources and page popularity. We use privacy-friendly settings.</li>
+            <li><strong>cookie_consent_status</strong> — remembers your cookie preferences so we don’t bother you each visit.</li>
+            <li><strong>newsletter_popup_seen</strong> — ensures we don’t interrupt your reading experience repeatedly.</li>
+        </ul>
+        <p class="small-meta">Note: Third-party services such as embedded garden tour videos (YouTube) or social links may install their own cookies. We limit these to enhance trust and provide clear labelling.</p>
+
+        <hr>
+
+        <h2>◼︎ Managing your cookie preferences</h2>
+        <p>Your consent matters. You have full control to accept, reject, or delete cookies at any moment. Use the interactive preference panel below or adjust your browser settings. Please note that disabling essential cookies may affect site functionality — like submitting a message through our contact form or accessing the nursery appointment scheduler.</p>
+        
+        <!-- interactive consent management panel (pure HTML/CSS/JS) -->
+        <div id="cookiePreferencePanel" class="consent-bar">
+            <div>
+                <strong>⚙️ Your cookie settings</strong>
+                <p style="margin-top: 4px; font-size: 0.85rem;">Choose which non-essential cookies you allow. Essential cookies remain active for core features.</p>
+            </div>
+            <div class="consent-buttons">
+                <button id="acceptAllBtn" class="cookie-btn primary">Accept all</button>
+                <button id="declineNonEssentialBtn" class="cookie-btn secondary">Reject non-essential</button>
+                <button id="customizePreferencesBtn" class="cookie-btn secondary">Customize</button>
+            </div>
+        </div>
+
+        <div id="customizeModal" style="display: none; background: #fff; border: 1px solid #ccc; border-radius: 28px; padding: 1.5rem; margin: 1rem 0 1.5rem; box-shadow: 0 12px 28px rgba(0,0,0,0.08);">
+            <h3 style="margin-bottom: 1rem;">Customize cookie consent</h3>
+            <label style="display: block; margin-bottom: 1rem;">
+                <input type="checkbox" id="optFunctional" checked disabled> 
+                <strong>Essential & functional cookies</strong> (always active — required for core experience)
+            </label>
+            <label style="display: block; margin-bottom: 1rem;">
+                <input type="checkbox" id="optAnalytics"> 
+                <strong>Analytics cookies</strong> — help us improve the gardening encyclopedia
+            </label>
+            <label style="display: block; margin-bottom: 1.5rem;">
+                <input type="checkbox" id="optMarketing"> 
+                <strong>Marketing & social cookies</strong> — relevant event updates & community reach
+            </label>
+            <div style="display: flex; gap: 1rem;">
+                <button id="saveCustomConsent" class="cookie-btn primary">Save preferences</button>
+                <button id="closeCustomModal" class="cookie-btn secondary">Cancel</button>
+            </div>
+        </div>
+
+        <div id="consentFeedbackMsg" style="margin: 0.5rem 0 0; font-size: 0.85rem; color: #2b6e3c;"></div>
+
+        <h2>◼︎ Third-party services & embedded content</h2>
+        <p>Our encyclopedia occasionally includes embedded videos (garden workshops), social media feeds, and maps. These third-party services may set their own cookies to function properly. For example, if you view a YouTube lecture on shade gardening, YouTube/Google may set cookies according to their own policies. We encourage you to review the privacy notices of these external platforms. Qroots Nature Spot does not control those cookies.</p>
+
+        <h2>◼︎ Updates to this cookie policy</h2>
+        <p>As our digital garden grows, we may refine this policy to reflect new practices or legal requirements. The effective date will be displayed at the bottom. We recommend checking this page occasionally. Any material changes will be communicated via a notice on our homepage or through email for registered users.</p>
+
+        <div class="badge-note">
+            <strong>📜 Data stewardship promise:</strong> We never sell cookie-related data. Any information gathered is used solely to nurture your Qroots experience — from remembering your favourite plant searches to minimising disruptions. Your trust is our soil.
+        </div>
+
+        <h2>◼︎ Browser controls & more information</h2>
+        <p>Most modern browsers allow you to manage cookie settings via the “Options” or “Preferences” menu. You can usually delete existing cookies, block new ones, or receive alerts before a cookie is stored. Below are links to helpful resources:</p>
+        <ul>
+            <li><a href="#" style="color:#000; text-decoration:underline;">Google Chrome cookie settings</a></li>
+            <li><a href="#" style="color:#000; text-decoration:underline;">Mozilla Firefox privacy preferences</a></li>
+            <li><a href="#" style="color:#000; text-decoration:underline;">Safari privacy & security</a></li>
+        </ul>
+        <p>If you have any questions about our use of cookies, please contact our Data Steward at <strong>privacy@qrootsnaturespot.com</strong> or via mail at the address in our footer.</p>
+        <hr>
+        <p class="small-meta" style="margin-top: 1rem;">Effective date: 1 April 2025 — last reviewed: March 2025</p>
+    </div>
+
+    <!-- additional gardening note in harmony with cookies policy -->
+    <div style="margin: 1rem 0 3rem 0; padding: 1.2rem; background: #fbfbf8; border-radius: 24px; border: 1px solid #e2e2e2;">
+        <h3 style="font-size: 1.3rem; display: flex; align-items: center; gap: 8px;">🌾 Digital seeds, real transparency</h3>
+        <p>Just as a gardener saves heirloom seeds responsibly, we treat your digital footprint with the same reverence. Our cookies are never overbearing — they simply help us grow a more intuitive, helpful, and serene platform for plant lovers around the world. For any cookie-related queries, our rootkeepers are a message away.</p>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-address">
+                <p><strong>📍 QROOTS NATURE SPOT</strong></p>
+                <p>126 Blackwood Lane, Garden District,</p>
+                <p>Birmingham, B47 8TH, United Kingdom</p>
+                <p>✆ <strong>+44 (0) 121 555 7890</strong></p>
+                <p>✉ hello@qrootsnaturespot.com</p>
+            </div>
+            <div class="footer-tag">
+                <p>🌿 timeless gardening · monochrome harmony</p>
+                <p style="font-size:0.8rem;">open daily: 9am – 6pm | nursery visits by appointment</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Qroots Nature Spot — cultivated wisdom. All rights reserved. Black & white aesthetic since inception.
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Cookie Preference Manager (client-side simulation with localStorage)
+    // For demonstration: stores consent choices and shows feedback, matching monochrome ethos.
+    
+    // Define keys
+    const CONSENT_KEY = 'qroots_cookie_consent';
+    const ANALYTICS_KEY = 'qroots_analytics_consent';
+    const MARKETING_KEY = 'qroots_marketing_consent';
+
+    function loadStoredPreferences() {
+        const consent = localStorage.getItem(CONSENT_KEY);
+        if (consent === null) {
+            // default state: no explicit choice, but we consider essential only; do not set analytics/marketing active
+            return { analytics: false, marketing: false, explicit: false };
+        }
+        try {
+            const data = JSON.parse(consent);
+            return {
+                analytics: data.analytics || false,
+                marketing: data.marketing || false,
+                explicit: data.explicit || false
+            };
+        } catch(e) {
+            return { analytics: false, marketing: false, explicit: false };
+        }
+    }
+
+    function savePreferences(analytics, marketing, explicit = true) {
+        const toStore = {
+            analytics: analytics,
+            marketing: marketing,
+            explicit: explicit,
+            timestamp: new Date().toISOString()
+        };
+        localStorage.setItem(CONSENT_KEY, JSON.stringify(toStore));
+        // for demo: we also store individual flags
+        localStorage.setItem(ANALYTICS_KEY, analytics ? 'accepted' : 'declined');
+        localStorage.setItem(MARKETING_KEY, marketing ? 'accepted' : 'declined');
+        
+        // Show feedback message
+        const feedbackDiv = document.getElementById('consentFeedbackMsg');
+        if (feedbackDiv) {
+            let msg = `🍪 Cookie preferences saved: ${analytics ? 'Analytics ON' : 'Analytics OFF'}, ${marketing ? 'Marketing ON' : 'Marketing OFF'}. Essential cookies remain active.`;
+            feedbackDiv.innerHTML = `<span style="background:#e9f5e9; padding:6px 14px; border-radius:40px; display:inline-block;">✓ ${msg}</span>`;
+            setTimeout(() => {
+                if(feedbackDiv) feedbackDiv.innerHTML = '';
+            }, 5000);
+        }
+        // update UI checkboxes if customize modal open
+        const analyticsChk = document.getElementById('optAnalytics');
+        const marketingChk = document.getElementById('optMarketing');
+        if(analyticsChk) analyticsChk.checked = analytics;
+        if(marketingChk) marketingChk.checked = marketing;
+    }
+
+    function applyConsentBasedOnUserChoice(acceptAll) {
+        if(acceptAll) {
+            savePreferences(true, true, true);
+        } else {
+            savePreferences(false, false, true);
+        }
+    }
+
+    // Accept All button
+    const acceptBtn = document.getElementById('acceptAllBtn');
+    if(acceptBtn) {
+        acceptBtn.addEventListener('click', () => {
+            applyConsentBasedOnUserChoice(true);
+        });
+    }
+
+    // Reject non-essential
+    const rejectBtn = document.getElementById('declineNonEssentialBtn');
+    if(rejectBtn) {
+        rejectBtn.addEventListener('click', () => {
+            applyConsentBasedOnUserChoice(false);
+        });
+    }
+
+    // Customize modal logic
+    const customizeBtn = document.getElementById('customizePreferencesBtn');
+    const modalDiv = document.getElementById('customizeModal');
+    const saveCustom = document.getElementById('saveCustomConsent');
+    const closeModalBtn = document.getElementById('closeCustomModal');
+    const analyticsCheck = document.getElementById('optAnalytics');
+    const marketingCheck = document.getElementById('optMarketing');
+    
+    if(customizeBtn) {
+        customizeBtn.addEventListener('click', () => {
+            // load current preferences into modal
+            const current = loadStoredPreferences();
+            if(analyticsCheck) analyticsCheck.checked = current.analytics;
+            if(marketingCheck) marketingCheck.checked = current.marketing;
+            if(modalDiv) modalDiv.style.display = 'block';
+        });
+    }
+    if(closeModalBtn) {
+        closeModalBtn.addEventListener('click', () => {
+            if(modalDiv) modalDiv.style.display = 'none';
+        });
+    }
+    if(saveCustom) {
+        saveCustom.addEventListener('click', () => {
+            const analyticsVal = analyticsCheck ? analyticsCheck.checked : false;
+            const marketingVal = marketingCheck ? marketingCheck.checked : false;
+            savePreferences(analyticsVal, marketingVal, true);
+            if(modalDiv) modalDiv.style.display = 'none';
+        });
+    }
+    
+    // Also initialize modal visibility hidden and load any initial preferences display
+    if(modalDiv) modalDiv.style.display = 'none';
+    
+    // Optional: on page load, show a small persistent status (non-intrusive)
+    window.addEventListener('DOMContentLoaded', () => {
+        const storedPref = loadStoredPreferences();
+        if(!storedPref.explicit) {
+            // no explicit consent yet, but we don't auto-show banner to respect subtle design — just a small info in feedback? optional.
+            const feedbackDiv = document.getElementById('consentFeedbackMsg');
+            if(feedbackDiv && !localStorage.getItem(CONSENT_KEY)) {
+                feedbackDiv.innerHTML = '<span style="background:#f3f3f0; padding:4px 12px; border-radius:40px; font-size:0.8rem;">🍪 We use cookies to improve your experience. Use the panel above to customise.</span>';
+                setTimeout(() => {
+                    if(feedbackDiv && feedbackDiv.innerHTML.includes('improve your experience')) feedbackDiv.innerHTML = '';
+                }, 7000);
+            }
+        } else {
+            if(analyticsCheck) analyticsCheck.checked = storedPref.analytics;
+            if(marketingCheck) marketingCheck.checked = storedPref.marketing;
+        }
+        // Additional: demo integration for forms consistency (optional but shows policy alignment)
+        console.log('Cookies policy ready — consent managed locally with transparency.');
+    });
+
+    // For any external links inside the policy (example links) we prevent default navigation for demo (just to keep consistency but we can leave default)
+    // However we keep them as standard # links but user can learn.
+    const allPolicyLinks = document.querySelectorAll('.policy-card a[href="#"]');
+    allPolicyLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const msgDiv = document.getElementById('consentFeedbackMsg');
+            if(msgDiv) {
+                msgDiv.innerHTML = '<span style="background:#f0f0f0; padding:4px 12px; border-radius:40px;">📘 Visit browser settings directly for deeper control. Qroots respects your choice.</span>';
+                setTimeout(() => { if(msgDiv) msgDiv.innerHTML = ''; }, 3000);
+            }
+        });
+    });
+</script>
+</body>
+</html>

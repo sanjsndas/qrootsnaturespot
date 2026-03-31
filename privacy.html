@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Qroots Nature Spot | Privacy Policy — Data Ethics & Monochrome Stewardship</title>
+    <meta name="description" content="Official Privacy Policy of Qroots Nature Spot. Learn how we collect, use, protect your personal data, your GDPR/UK rights, and our minimal-data philosophy.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffffff;
+            color: #000000;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* header & nav (mirror main site) */
+        header {
+            background: #000000;
+            color: #ffffff;
+            padding: 1.2rem 0;
+            border-bottom: 2px solid #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo h1 {
+            font-size: 2rem;
+            letter-spacing: -0.02em;
+            font-weight: 700;
+        }
+        .logo p {
+            font-size: 0.85rem;
+            opacity: 0.8;
+            letter-spacing: 0.3px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        .nav-links a:hover {
+            opacity: 0.7;
+            text-decoration: underline;
+        }
+
+        /* page title */
+        .page-header {
+            background: #f5f5f5;
+            padding: 2.5rem 0;
+            border-bottom: 1px solid #ccc;
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 2.8rem;
+            letter-spacing: -0.02em;
+            font-weight: 700;
+        }
+        .page-header p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0.75rem auto 0;
+            color: #2c2c2c;
+        }
+
+        /* legal content styling */
+        .legal-content {
+            margin: 3rem 0;
+        }
+        .legal-card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 24px;
+            padding: 2rem 2rem 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+            transition: box-shadow 0.2s;
+        }
+        .legal-card:hover {
+            box-shadow: 0 12px 22px rgba(0,0,0,0.05);
+        }
+        .legal-card h2 {
+            font-size: 1.9rem;
+            margin-bottom: 1rem;
+            border-left: 5px solid #000;
+            padding-left: 1rem;
+            font-weight: 600;
+        }
+        .legal-card h3 {
+            font-size: 1.3rem;
+            margin: 1.5rem 0 0.75rem;
+            font-weight: 600;
+        }
+        .legal-card p, .legal-card li {
+            color: #1f1f1f;
+            margin-bottom: 0.9rem;
+            font-size: 1rem;
+        }
+        .legal-card ul, .legal-card ol {
+            margin: 0.8rem 0 1rem 2rem;
+        }
+        .legal-card li {
+            margin-bottom: 0.5rem;
+        }
+        .badge-date {
+            display: inline-block;
+            background: #000;
+            color: #fff;
+            font-size: 0.75rem;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            letter-spacing: 0.3px;
+            margin-bottom: 1.2rem;
+        }
+        hr.divider {
+            margin: 1.5rem 0;
+            border: 0;
+            height: 1px;
+            background: #ddd;
+        }
+        .highlight-monochrome {
+            background: #fafafa;
+            border-left: 3px solid #000;
+            padding: 0.8rem 1.2rem;
+            margin: 1rem 0;
+            font-style: normal;
+        }
+        .table-minimal {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.2rem 0;
+        }
+        .table-minimal th, .table-minimal td {
+            border: 1px solid #ddd;
+            padding: 0.75rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        .table-minimal th {
+            background: #f1f1f1;
+            font-weight: 600;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #000;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+            transition: opacity 0.2s;
+        }
+        .back-link:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            background: #000000;
+            color: #dddddd;
+            padding: 2.5rem 0;
+            margin-top: 3rem;
+            border-top: 1px solid #333;
+        }
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        .footer-address p {
+            margin: 0.3rem 0;
+        }
+        .footer-address strong {
+            color: white;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.2rem;
+            }
+            .legal-card h2 {
+                font-size: 1.6rem;
+            }
+            .page-header h1 {
+                font-size: 2rem;
+            }
+            .table-minimal th, .table-minimal td {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="logo">
+            <h1>🌿 QROOTS NATURE SPOT</h1>
+            <p>monochrome horticulture · timeless cultivation</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms Of Privacy</a></li>
+            <li><a href="privacy.html" style="text-decoration: underline; opacity: 0.9;">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="page-header">
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p>Minimal data, maximal transparency. How we honor your personal information — from root to leaf.</p>
+    </div>
+</section>
+
+<div class="container legal-content">
+    <!-- quick nav back to terms? optional but elegant -->
+    <a href="terms.html" class="back-link">← View Terms of Service & Privacy Overview</a>
+
+    <!-- MAIN PRIVACY POLICY CARD -->
+    <div class="legal-card">
+        <span class="badge-date">📅 Effective: March 30, 2026 | Last updated: March 30, 2026</span>
+        <h2>Privacy Policy — Our Commitment to Digital Stewardship</h2>
+        <p>Qroots Nature Spot ("we", "us", "our") operates <strong>qrootsnaturespot.com</strong> (the "Site"). This Privacy Policy explains our practices regarding the collection, use, and disclosure of information that you provide when you visit our website or interact with our gardening community. We are rooted in the UK and follow the UK General Data Protection Regulation (UK GDPR), the EU GDPR, and the Data Protection Act 2018. By using the Site, you consent to the practices described in this policy.</p>
+        
+        <div class="highlight-monochrome">
+            🌱 <strong>Our philosophy:</strong> Just as a garden thrives on balance, we collect only what’s essential — never exploiting your data. Transparency, simplicity, and respect are the pillars of our privacy approach.
+        </div>
+
+        <h3>1. Information We Collect</h3>
+        <p>We gather two categories of information to improve your experience and share meaningful horticultural content.</p>
+        <ul>
+            <li><strong>1.1 Automatically Collected Information:</strong> When you browse, we automatically receive certain technical data: IP address (anonymized where possible), browser type, operating system, referring URLs, pages viewed, timestamps, and interaction patterns. This helps us understand which plant guides or articles are most popular and improve our monochrome design.</li>
+            <li><strong>1.2 Information You Provide Voluntarily:</strong> This includes data you enter when subscribing to our newsletter, downloading free gardening resources, contacting us via forms, leaving comments (if enabled), registering for workshops, or requesting nursery appointments. Typical fields: name, email address, optional location (country or city) to tailor seasonal advice, and any message content.</li>
+            <li><strong>1.3 Sensitive Data:</strong> We never request or intentionally collect sensitive data such as health information, political opinions, or financial details. Payment processing for any future products is handled by third-party processors (e.g., Stripe) who adhere to PCI-DSS standards — we do not store card details.</li>
+        </ul>
+
+        <h3>2. How We Use Your Information</h3>
+        <p>We process personal data only for legitimate interests tied to our mission of ethical gardening education:</p>
+        <ul>
+            <li>To deliver the newsletter, seasonal planting reminders, and exclusive monochrome guides — you may unsubscribe with one click.</li>
+            <li>To respond to inquiries, provide customer support, and manage nursery visit bookings.</li>
+            <li>To analyze aggregated trends to enhance content (e.g., which soil health articles resonate).</li>
+            <li>To ensure security, detect fraud, and maintain the technical integrity of the Site.</li>
+            <li>To comply with legal obligations or enforce our Terms of Service.</li>
+        </ul>
+        <p><strong>No selling, renting, or trading:</strong> Your personal data will never be sold to third parties for marketing purposes. Any sharing is limited to trusted service providers (e.g., email delivery platform, analytics) bound by strict confidentiality agreements.</p>
+
+        <h3>3. Cookies & Similar Technologies</h3>
+        <p>We use minimal cookies to ensure functionality and gather anonymized analytics. For a detailed breakdown of cookie types, purposes, and retention, please refer to our separate <a href="cookies.html" style="color:#000; text-decoration:underline; font-weight:500;">Cookies Policy</a>. In summary:</p>
+        <ul>
+            <li><strong>Essential cookies:</strong> Required for navigation, security, and cookie consent preferences.</li>
+            <li><strong>Preference cookies:</strong> Remember your consent choices or language settings.</li>
+            <li><strong>Analytics cookies:</strong> Privacy-first solution (no cross-site tracking) to count unique visitors and page views — never building individual profiles.</li>
+        </ul>
+        <p>You can manage cookie preferences via the cookie banner or browser settings. Disabling non-essential cookies won't affect access to gardening articles.</p>
+
+        <h3>4. Legal Basis for Processing (GDPR/UK GDPR)</h3>
+        <p>We rely on the following lawful bases:</p>
+        <ul>
+            <li><strong>Consent:</strong> For sending newsletters, storing non-essential cookies, and optional data collection.</li>
+            <li><strong>Contractual necessity:</strong> When you request services like workshop registration or nursery appointments.</li>
+            <li><strong>Legitimate interests:</strong> To improve the Site, protect against abuse, analyze engagement with gardening content — always balanced against your privacy rights.</li>
+            <li><strong>Legal compliance:</strong> To meet regulatory or law enforcement obligations.</li>
+        </ul>
+
+        <h3>5. Data Retention</h3>
+        <p>We retain personal data only as long as necessary:</p>
+        <ul>
+            <li>Newsletter subscribers: data kept until you unsubscribe or request deletion.</li>
+            <li>Contact form inquiries: retained for up to 24 months for follow-up, unless a business relationship continues.</li>
+            <li>Analytics data: anonymized and aggregated after 26 months.</li>
+            <li>Any data subject to legal hold may be retained longer.</li>
+        </ul>
+
+        <h3>6. Your Privacy Rights (Subject Access & Control)</h3>
+        <p>Under UK and EU data protection laws, you have the following rights:</p>
+        <ul>
+            <li><strong>Right to access:</strong> Request a copy of your personal data we hold.</li>
+            <li><strong>Right to rectification:</strong> Correct inaccurate or incomplete data.</li>
+            <li><strong>Right to erasure (“right to be forgotten”):</strong> Request deletion of your data, subject to exceptions.</li>
+            <li><strong>Right to restrict processing:</strong> Limit how we use your data.</li>
+            <li><strong>Right to data portability:</strong> Receive your data in a structured, machine-readable format.</li>
+            <li><strong>Right to object:</strong> Object to processing based on legitimate interests or direct marketing.</li>
+            <li><strong>Right to withdraw consent:</strong> Withdraw any previously given consent at any time.</li>
+        </ul>
+        <p>To exercise these rights, please email <strong>privacy@qrootsnaturespot.com</strong> or use our contact details below. We will respond within one month. You also have the right to lodge a complaint with the UK Information Commissioner’s Office (ICO) if you believe your data rights are infringed.</p>
+
+        <h3>7. Data Security & International Transfers</h3>
+        <p>We implement appropriate technical and organizational measures — including SSL encryption, access controls, and regular updates — to safeguard your data. While we are based in the United Kingdom, some service providers may operate in other countries (e.g., email platforms). For transfers outside the UK/EEA, we ensure adequate safeguards such as Standard Contractual Clauses (SCCs) or equivalent protections. By using our Site, you acknowledge such transfers.</p>
+
+        <h3>8. Children’s Privacy</h3>
+        <p>Qroots Nature Spot celebrates gardening with families, but we do not knowingly collect personal data from children under 13. If you are a parent or guardian and believe your child has provided us with information, please contact us immediately. We will delete such information promptly.</p>
+
+        <h3>9. Third-Party Links & Affiliate Partners</h3>
+        <p>Our content may include links to external seed suppliers, tool manufacturers, or educational resources. These websites have their own privacy policies, and we are not responsible for their practices. We may use affiliate links; however, no personal data is shared with affiliate networks unless you click and interact with those third parties. Any commission earned supports our gardening mission.</p>
+
+        <!-- Additional details: Disclosure for legal purposes -->
+        <h3>10. Disclosure of Personal Information</h3>
+        <p>We may share information if required by law, court order, or governmental regulation, or to protect the rights, property, or safety of Qroots Nature Spot, our users, or the public. In the event of a merger, acquisition, or sale of assets, user data may be transferred — we will notify you via prominent notice.</p>
+
+        <h3>11. Changes to This Privacy Policy</h3>
+        <p>We may update this policy periodically to reflect changes in practices or legal requirements. The “Effective Date” at the top indicates the latest revision. Material changes will be communicated via a banner on the homepage or email notification (for subscribers). Continued use of the Site after updates constitutes acceptance.</p>
+
+        <div class="highlight-monochrome">
+            📬 <strong>Data Protection Officer (DPO):</strong> For privacy-specific inquiries or to exercise your rights, you can reach our DPO at dpo@qrootsnaturespot.com or by postal mail at Qroots Nature Spot, 126 Blackwood Lane, Garden District, Birmingham, B47 8TH, United Kingdom.
+        </div>
+    </div>
+
+    <!-- COOKIE SUMMARY TABLE CARD (separate but coherent) -->
+    <div class="legal-card">
+        <h2>Cookie & Tracking Technology Details</h2>
+        <p>To ensure full transparency, below is a simplified overview of cookies used on qrootsnaturespot.com. For granular control, manage consent via our cookie banner or browser settings.</p>
+        
+        <table class="table-minimal">
+            <thead>
+                <tr><th>Cookie Name / Category</th><th>Purpose</th><th>Duration</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>qroots_session</td><td>Essential: maintains your session and security</td><td>Session / 24h</td></tr>
+                <tr><td>cookie_consent_status</td><td>Remembers your cookie preferences</td><td>12 months</td></tr>
+                <tr><td>_ga (anonymized)</td><td>Privacy-friendly analytics (aggregated counts)</td><td>14 months</td></tr>
+                <tr><td>pref_theme</td><td>Remembers monochrome display preferences (if any)</td><td>6 months</td></tr>
+            </tbody>
+        </table>
+        <p>We do not use advertising cookies or retargeting pixels. Your browsing remains private and never sold to advertisers.</p>
+        <p>For more information or to disable cookies, visit <a href="cookies.html" style="color:#000; font-weight:500;">full Cookies Policy →</a></p>
+    </div>
+
+    <!-- DATA SUBJECT RIGHTS SUMMARY + CONTACT INFO -->
+    <div class="legal-card">
+        <h2>Exercising Your Privacy Rights & Contact Us</h2>
+        <p>If you have questions, requests, or concerns regarding your data or this Privacy Policy, please don't hesitate to reach out. We’re committed to resolving any issues promptly.</p>
+        <p><strong>✉ Email (general & data requests):</strong> hello@qrootsnaturespot.com <br>
+        <strong>🔐 Privacy-specific / DPO:</strong> dpo@qrootsnaturespot.com <br>
+        <strong>📍 Postal address:</strong> Qroots Nature Spot, 126 Blackwood Lane, Garden District, Birmingham, B47 8TH, United Kingdom <br>
+        <strong>📞 Phone:</strong> +44 (0) 121 555 7890 (Mon–Fri, 9am–4pm GMT)</p>
+        <p>We aim to acknowledge requests within 5 business days and provide substantive responses within one month. If you are unsatisfied with our response, you have the right to lodge a complaint with the <strong>Information Commissioner’s Office (ICO)</strong> at <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer" style="color:#000;">ico.org.uk</a>.</p>
+        <hr class="divider">
+        <p><strong>Consent Acknowledgment:</strong> By continuing to use Qroots Nature Spot, you acknowledge that you have read and understood this Privacy Policy and agree to the collection and processing of your information as described.</p>
+        <p style="margin-top: 1rem; font-size:0.9rem;">Last policy review: March 2026 — crafted with monochrome integrity.</p>
+    </div>
+
+    <!-- additional mini FAQ or note about children / community -->
+    <div class="legal-card">
+        <h2>Gardening Community & Data Ethics Pledge</h2>
+        <p>As a platform dedicated to horticulture wisdom, we treat your data with the same care we give to heirloom seeds. We do not engage in dark patterns, deceptive consent, or hidden tracking. Your trust is the foundation of our digital soil.</p>
+        <p>If you ever feel your privacy expectations are not met, please reach out directly — we listen, we improve, and we stay rooted in accountability.</p>
+        <div class="highlight-monochrome">
+            🌾 “The best fertilizer is the gardener’s shadow — and the best privacy practice is respect.” — Qroots Nature Spot
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-address">
+                <p><strong>📍 QROOTS NATURE SPOT</strong></p>
+                <p>126 Blackwood Lane, Garden District,</p>
+                <p>Birmingham, B47 8TH, United Kingdom</p>
+                <p>✆ <strong>+44 (0) 121 555 7890</strong></p>
+                <p>✉ hello@qrootsnaturespot.com</p>
+            </div>
+            <div class="footer-tag">
+                <p>🌿 timeless gardening · monochrome harmony</p>
+                <p style="font-size:0.8rem;">open daily: 9am – 6pm | nursery visits by appointment</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025–2026 Qroots Nature Spot — cultivated wisdom. All rights reserved. Black & white aesthetic since inception.
+        </div>
+    </div>
+</footer>
+</body>
+</html>

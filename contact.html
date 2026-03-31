@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Qroots Nature Spot | Contact — Monochrome Gardening Wisdom</title>
+    <meta name="description" content="Reach the curators of the ultimate gardening encyclopedia. Visit our nursery, send inquiries, or join the monochrome gardening community.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffffff;
+            color: #000000;
+            font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* header (monochrome consistency) */
+        header {
+            background: #000000;
+            color: #ffffff;
+            padding: 1.2rem 0;
+            border-bottom: 2px solid #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo h1 {
+            font-size: 2rem;
+            letter-spacing: -0.02em;
+            font-weight: 700;
+        }
+        .logo p {
+            font-size: 0.85rem;
+            opacity: 0.8;
+            letter-spacing: 0.3px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        .nav-links a:hover {
+            opacity: 0.7;
+            text-decoration: underline;
+        }
+
+        /* page hero */
+        .page-hero {
+            background: #f5f5f5;
+            padding: 3rem 0;
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+        }
+        .page-hero h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+        .page-hero p {
+            max-width: 700px;
+            margin: 0.8rem auto 0;
+            font-size: 1.2rem;
+            color: #2c2c2c;
+        }
+
+        /* main contact layout */
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            margin: 4rem 0;
+        }
+        .contact-info {
+            flex: 1.2;
+            min-width: 260px;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 28px;
+            padding: 2rem 2rem 2.2rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+            transition: box-shadow 0.2s;
+        }
+        .contact-form {
+            flex: 2;
+            min-width: 320px;
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 28px;
+            padding: 2rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+        }
+        .info-block {
+            margin-bottom: 2rem;
+        }
+        .info-block h3 {
+            font-size: 1.6rem;
+            border-left: 4px solid #000;
+            padding-left: 0.8rem;
+            margin-bottom: 1.2rem;
+            font-weight: 600;
+        }
+        .contact-detail {
+            margin-bottom: 1.5rem;
+        }
+        .contact-detail strong {
+            font-weight: 700;
+            display: inline-block;
+            min-width: 85px;
+            font-size: 1rem;
+        }
+        .contact-detail span, .contact-detail a {
+            color: #1a1a1a;
+            text-decoration: none;
+            border-bottom: 1px dotted #aaa;
+        }
+        .contact-detail a:hover {
+            border-bottom: 1px solid #000;
+        }
+        .nursery-hours {
+            background: #fafaf7;
+            padding: 1rem 1.2rem;
+            border-radius: 20px;
+            margin: 1.8rem 0;
+            border-left: 3px solid #000;
+        }
+        .nursery-hours p {
+            margin: 0.4rem 0;
+        }
+        .social-links {
+            display: flex;
+            gap: 1.2rem;
+            margin-top: 1.8rem;
+            flex-wrap: wrap;
+        }
+        .social-links a {
+            color: #000;
+            text-decoration: none;
+            font-weight: 500;
+            border: 1px solid #ccc;
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            transition: all 0.2s;
+            font-size: 0.9rem;
+        }
+        .social-links a:hover {
+            background: #000;
+            color: #fff;
+            border-color: #000;
+        }
+
+        /* form styling */
+        .form-group {
+            margin-bottom: 1.4rem;
+        }
+        .form-group label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 0.4rem;
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+        }
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            border: 1px solid #bbb;
+            border-radius: 20px;
+            font-family: inherit;
+            font-size: 1rem;
+            background: #fff;
+            transition: 0.2s;
+        }
+        .form-group input:focus, 
+        .form-group select:focus, 
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #000;
+            box-shadow: 0 0 0 2px rgba(0,0,0,0.05);
+        }
+        .radio-group {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 0.3rem;
+        }
+        .radio-group label {
+            font-weight: normal;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .submit-btn {
+            background: #000;
+            color: #fff;
+            border: none;
+            padding: 0.9rem 2rem;
+            border-radius: 40px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s, transform 0.1s;
+            width: 100%;
+            letter-spacing: 0.3px;
+        }
+        .submit-btn:hover {
+            opacity: 0.85;
+            transform: scale(0.99);
+        }
+        .note-meta {
+            font-size: 0.75rem;
+            margin-top: 1rem;
+            text-align: center;
+            color: #555;
+            border-top: 1px solid #eee;
+            padding-top: 1rem;
+        }
+
+        /* map & extra charm */
+        .map-card {
+            margin: 2rem 0 4rem;
+            background: #fefefe;
+            border: 1px solid #e2e2e2;
+            border-radius: 32px;
+            overflow: hidden;
+        }
+        .map-placeholder {
+            background: #eae9e6;
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            color: #2c2c2c;
+            font-weight: 500;
+            background-image: radial-gradient(circle at 10% 30%, #ddd 1px, transparent 1px);
+            background-size: 18px 18px;
+        }
+        .map-placeholder p {
+            background: rgba(255,255,240,0.85);
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            backdrop-filter: blur(2px);
+        }
+        .hr-styled {
+            margin: 1rem 0;
+            border-color: #ddd;
+        }
+
+        footer {
+            background: #000000;
+            color: #dddddd;
+            padding: 2.5rem 0;
+            margin-top: 2rem;
+            border-top: 1px solid #333;
+        }
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        .footer-address p {
+            margin: 0.3rem 0;
+        }
+        .footer-address strong {
+            color: white;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 780px) {
+            .container {
+                padding: 0 1.2rem;
+            }
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+            .contact-grid {
+                gap: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="logo">
+            <h1>🌿 QROOTS NATURE SPOT</h1>
+            <p>monochrome horticulture · timeless cultivation</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="terms.html">Terms Of Privacy</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="cookies.html">Cookies Policy</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <h1>⚫ reach the rootkeepers ⚪</h1>
+        <p>Inquiries, nursery visits, or simply sharing your monochrome garden stories — we’re here to cultivate connection.</p>
+    </div>
+</section>
+
+<div class="container">
+    <div class="contact-grid">
+        <!-- LEFT: Contact details & location (text heavy with gardening ethos) -->
+        <div class="contact-info">
+            <div class="info-block">
+                <h3>◼︎ studio & nursery</h3>
+                <div class="contact-detail">
+                    <strong>📍 address</strong>
+                    <span>126 Blackwood Lane, Garden District,<br> Birmingham, B47 8TH, United Kingdom</span>
+                </div>
+                <div class="contact-detail">
+                    <strong>✆ phone</strong>
+                    <a href="tel:+441215557890">+44 (0) 121 555 7890</a>
+                </div>
+                <div class="contact-detail">
+                    <strong>✉ email</strong>
+                    <a href="mailto:hello@qrootsnaturespot.com">hello@qrootsnaturespot.com</a>
+                </div>
+                <div class="nursery-hours">
+                    <p><strong>🌱 nursery & garden gates</strong><br>
+                    Monday – Friday: 9:00 – 17:30<br>
+                    Saturday: 10:00 – 16:00<br>
+                    Sunday & bank holidays: closed (open by appointment for collectors)<br>
+                    *last entry 45 mins before closing*</p>
+                </div>
+            </div>
+
+            <div class="info-block">
+                <h3>◼︎ monochrome community</h3>
+                <p>Join our gatherings, workshops on soil-building, pruning symposiums, and black & white garden tours. For press or collaboration, contact our editorial team.</p>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">X (garden feed)</a>
+                    <a href="#">YouTube / lectures</a>
+                    <a href="#">Newsletter</a>
+                </div>
+            </div>
+            <div class="info-block" style="margin-top: 1rem;">
+                <h3>◼︎ gardening hotline</h3>
+                <p>Urgent horticultural advice? Dial our plant clinic: <strong>+44 (0) 121 555 7891</strong> (Mon–Fri 10am–4pm). We assist with pests, diseases, pruning dilemmas, and soil diagnostics — always rooted in organic wisdom.</p>
+            </div>
+        </div>
+
+        <!-- RIGHT: Contact Form (functional + elegant) -->
+        <div class="contact-form">
+            <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem; border-left: 4px solid #000; padding-left: 1rem;">✎ send a message</h3>
+            <p style="margin-bottom: 1.5rem; color: #3a3a3a;">We reply within 2–3 business days. Let's grow together.</p>
+            <form id="contactForm" action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Full name *</label>
+                    <input type="text" id="name" name="name" required placeholder="e.g., Elara Greenwood">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email address *</label>
+                    <input type="email" id="email" name="email" required placeholder="hello@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">-- select one --</option>
+                        <option>Nursery visit / appointment</option>
+                        <option>Garden consultation request</option>
+                        <option>Workshop & events inquiry</option>
+                        <option>Press / media collaboration</option>
+                        <option>General gardening question</option>
+                        <option>Feedback about the encyclopedia</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Preferred contact method</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="contact_method" value="email" checked> Email</label>
+                        <label><input type="radio" name="contact_method" value="phone"> Phone</label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your message (soil, plants, philosophy, or anything green) *</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Tell us about your garden dreams, specific questions, or appointment details..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="newsletter">🌿 Qroots newsletter (weekly monochrome insights)</label>
+                    <select id="newsletter" name="newsletter">
+                        <option value="subscribe">Yes, I'd love to receive timeless gardening wisdom</option>
+                        <option value="nosub">No thanks, just this message</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">⟡ send cultivated note ⟡</button>
+                <div class="note-meta">
+                    By submitting, you agree to our privacy policy. We respect your data & never share.
+                </div>
+            </form>
+            <div id="formFeedback" style="margin-top: 1rem; font-size: 0.9rem; text-align: center;"></div>
+        </div>
+    </div>
+
+    <!-- MAP inspired area (monochrome style) -->
+    <div class="map-card">
+        <div class="map-placeholder">
+            <p>🗺️ 126 Blackwood Lane · Birmingham · UK</p>
+            <p style="font-size: 0.8rem; margin-top: 6px;">〣 rustic walled garden 〣 heritage plant nursery 〣</p>
+            <p style="font-size: 0.7rem; margin-top: 12px;">[ black & white cartography: find us by the yew archway ]</p>
+        </div>
+    </div>
+
+    <!-- additional contact text block with gardening expertise (rich wording) -->
+    <div style="margin: 1rem 0 3rem 0; padding: 1.2rem; background: #fbfbf8; border-radius: 24px; border: 1px solid #e2e2e2;">
+        <h3 style="font-size: 1.4rem; display: flex; align-items: center; gap: 8px;">🖋️ correspondence & garden wisdom</h3>
+        <p style="margin-top: 0.8rem;">For over a decade, Qroots Nature Spot has been a sanctuary for gardeners who appreciate the quiet drama of monochrome planting — where texture, light, and shadow compose living art. Our team includes master gardeners, soil ecologists, and heritage horticulturists. We answer every inquiry with the same depth found in our 78,000-word encyclopedia. Whether you need troubleshooting for your black mondo grass or a custom design plan for a silver-and-charcoal border, we’re here to guide. Post your pressed specimens? Yes — we accept botanical letters (send to the above address). Let's honour the craft of cultivation together.</p>
+        <div style="display: flex; gap: 1.5rem; margin-top: 1.2rem; flex-wrap: wrap;">
+            <div><strong>📞 Plant emergency</strong> — 011 44 121 555 7892</div>
+            <div><strong>📠 Nursery fax (rare seeds)</strong> — +44 121 555 7893</div>
+            <div><strong>🌐 Online shop / rare bulbs</strong> — shop.qrootsnaturespot.com</div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div class="footer-address">
+                <p><strong>📍 QROOTS NATURE SPOT</strong></p>
+                <p>126 Blackwood Lane, Garden District,</p>
+                <p>Birmingham, B47 8TH, United Kingdom</p>
+                <p>✆ <strong>+44 (0) 121 555 7890</strong></p>
+                <p>✉ hello@qrootsnaturespot.com</p>
+            </div>
+            <div class="footer-tag">
+                <p>🌿 timeless gardening · monochrome harmony</p>
+                <p style="font-size:0.8rem;">open daily: 9am – 6pm | nursery visits by appointment</p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Qroots Nature Spot — cultivated wisdom. All rights reserved. Black & white aesthetic since inception.
+        </div>
+    </div>
+</footer>
+
+<script>
+    // simple client-side form handling with feedback (no actual backend, but simulates submission + respects monochrome style)
+    const form = document.getElementById('contactForm');
+    const feedbackDiv = document.getElementById('formFeedback');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        // get values for a minimal validation
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const subject = document.getElementById('subject').value;
+        const message = document.getElementById('message').value.trim();
+
+        if (!name || !email || !subject || !message) {
+            feedbackDiv.innerHTML = '<span style="color:#b91c1c; background:#fff0f0; padding:8px 16px; border-radius:40px;">❄️ Please fill all required fields (name, email, subject, message).</span>';
+            return;
+        }
+        if (!email.includes('@') || !email.includes('.')) {
+            feedbackDiv.innerHTML = '<span style="color:#b91c1c; background:#fff0f0; padding:8px 16px; border-radius:40px;">✧ Please provide a valid email address.</span>';
+            return;
+        }
+
+        // Simulate sending (visual monochrome confirmation)
+        feedbackDiv.innerHTML = '<span style="color:#155724; background:#e9f5e9; padding:10px 18px; border-radius:40px; display:inline-block;">✓ Thank you, ' + escapeHtml(name) + '! Your message has been delivered to the rootkeepers. We reply within 48h. 🌱</span>';
+        form.reset();
+        setTimeout(() => {
+            feedbackDiv.innerHTML = '';
+        }, 8000);
+    });
+
+    function escapeHtml(str) {
+        if(!str) return '';
+        return str.replace(/[&<>]/g, function(m) {
+            if(m === '&') return '&amp;';
+            if(m === '<') return '&lt;';
+            if(m === '>') return '&gt;';
+            return m;
+        }).replace(/[\uD800-\uDBFF][\uDC00-\uDFFF]/g, function(c) {
+            return c;
+        });
+    }
+</script>
+</body>
+</html>
